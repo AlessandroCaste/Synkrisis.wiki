@@ -29,7 +29,7 @@ controls:
 If a controls statement is present you have to specify at least a control.
 Note going forward: 
 IDENTIFIER : The typical variable identifier that can't begin with a number ('x', 'Foo')
-You can't have two controls,names,rules,properties sharing the same identifier, but you can have repeted identifiers in different sets (a control and a rule sharing the same name). 
+You can't have two controls,names,rules,properties sharing the same identifier, but you can have repeted identifiers in different sets (a control and a rule sharing the same name). Properties can share names with rules without raising errors.
 This latter case generates a warning, but the model is considered fine.
 ARITY : a natural integer.
 
