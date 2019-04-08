@@ -180,4 +180,4 @@ E ::= integer literal
 
 ____________________________
 Here usual boolean predicates are used.  
-predicates may be something like : empty(), terminal(), matches(t) as specified in bigmc syntax.
+predicates may be something along the lines of empty(), terminal(), matches(t) as specified in bigmc syntax.
