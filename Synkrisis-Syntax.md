@@ -78,7 +78,7 @@ rule movementAirport =
 	Zone[@w,@x].$0 || Zone[@x,@z].(Pax[@y] | $1)
 ``` 
 
-rule_body respects the 'term language' you will find at the bottom of this page.
+rule_body respects the 'term language'.
 
 
 ## Model
@@ -113,8 +113,8 @@ Gates.(
 )
 ``` 
 
-The model_body respects the 'term language' you will find at the bottom of this page.
-
+The model_body respects the 'term language'.
+Note that no variables ('@') can be specified in models.  
 ## Properties
 Properties specify special condition the model must satisfy at any step during state generation.
 There can be multiple properties and are specified in the following way:
@@ -127,7 +127,7 @@ _Example_
 property finished = !empty()
 ``` 
 
-The property_body respect the property language specified at the bottom of the page.
+The property_body respect the 'property language'.
 
 ## Term Language
 
@@ -159,6 +159,8 @@ $n   : bigraph hole
 nil  : empty node  
     -    : unlinked  
 
+Of course, n may cover controls and names already defined.    
+
 
 ## Property Language
 
@@ -177,4 +179,5 @@ E ::= predicate(parameters)
 E ::= integer literal  
 
 ____________________________
-Here usual boolean predicates are used.
+Here usual boolean predicates are used.  
+predicates may be something like : empty(), terminal(), matches(t) as specified in bigmc syntax.
