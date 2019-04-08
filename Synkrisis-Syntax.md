@@ -131,49 +131,50 @@ The property_body respect the property language specified at the bottom of the p
 
 ## Term Language
 
-T ::= K.T
+T ::= K.T  
 T ::= T | T  
 T ::= T || T  
 T ::= $n   
-T ::= K 
-T ::= nil
-K ::= k[names] 
-K ::= k
+T ::= K  
+T ::= nil  
+K ::= k[names]  
+K ::= k  
+  
+names ::= n , names   
+names ::= n  
 
-names ::= n , names 
-names ::= n
-
-n ::= [a-zA-Z][a-zA-Z0-9]* 
-n ::= -
-n ::= @[a-zA-Z][a-zA-Z0-9]* 
+n ::= [a-zA-Z][a-zA-Z0-9]*   
+n ::= -  
+n ::= @[a-zA-Z][a-zA-Z0-9]*   
 
 _____________________________
 
 Bigraph formalisms:
 
-.    : nesting
-|    : parallel region
-||   : top-level parallel region
-[]   : links
-$n   : bigraph hole
-nil  : empty node
--    : unlinked
+.    : nesting  
+|    : parallel region  
+||   : top-level parallel region  
+[]   : links  
+$n   : bigraph hole  
+nil  : empty node  
+    -    : unlinked  
 
 
 ## Property Language
 
-P ::= B && B 
-P ::= B || B 
-P ::= !B
+P ::= B && B  
+P ::= B || B  
+P ::= !B  
+  
+B ::= E == E  
+B ::= E != E  
+B ::= E <= E  
+B ::= E >= E  
+B ::= E < E  
+B ::= E > E  
+  
+E ::= predicate(parameters)  
+E ::= integer literal  
 
-B ::= E == E 
-B ::= E != E 
-B ::= E <= E 
-B ::= E >= E 
-B ::= E < E 
-B ::= E > E
-
-E ::= predicate(parameters) 
-E ::= integer literal 
-
-Where usual boolean predicates are used.
+____________________________
+Here usual boolean predicates are used.
