@@ -16,8 +16,8 @@ Note that spacing does not matter and ';' gets simply discarded by the parser.
 Single-Line comments are introduced by '#'
 Multi-Line comments are encapsuled between /* [TEXT] */
 
-Synkrisis as of now accepts .txt and .bigraph files.
-**Note:** code in this page refers to the 'airport2.bigraph' you can find as a sample in the repo.
+Synkrisis as of now accepts .txt and .bigraph files.  
+**Note:** code in this page refers to the 'airport.bigraph' you can find as a sample in the repo.
 ## Controls
 In a bigraph, every node is assigned a control. Each control may have a number of ports, that is, its arity.
 A "controls" statements enclose all controls of the models and has the following structure: 
