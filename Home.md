@@ -2,15 +2,25 @@
 
 Synkrisis is a toolchain designed to be extensible.  
 It supports BRS (bigraphic reactive systems) and integrates different tools to provide complete analysis.  
-The tool itself employs a simple syntax in order to specify models.
-You can discover more about it here:
+
+### Specification Layer
+***
+The basic duty of Synkrisis is checking that your bigraph model is complying with its syntax.  
+Once standardized, model can be trasformed and seamlessly submitted to external tools.  
 
 [Synkrisis Syntax](https://github.com/AlessandroCaste/Synkrisis/wiki/Synkrisis-Syntax)
 
-The barebone behavior of Synkrisis is checking whether such syntax is respected.
-Currently, these are the analyses the tool makes.
+[Specification Layer: relevant checks](https://github.com/AlessandroCaste/Synkrisis/wiki/Specification-Layer)
 
-From there it will then output the model to different model checkers.
+   
+### Basic plug-ins
+***
+
+### Adding further plugins
+***
+
+### Bigraphs
+***
 
 [A quick introduction on bigraphs by IT University of Copenaghen](https://www.itu.dk/research/pls/wiki/index.php/A_Brief_Introduction_To_Bigraphs)
 
