@@ -1,4 +1,4 @@
-### Overview
+## Overview
 
 Synkrisis syntax aims to be light and accessible.
 Any model checker that wishes to integrate with Synkrisis can exploit the constructs we detail here.
