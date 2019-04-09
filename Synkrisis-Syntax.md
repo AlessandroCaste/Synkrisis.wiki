@@ -25,15 +25,18 @@ In a bigraph, every node is assigned a control. Each control may have a number o
 A "controls" statements enclose all controls of the models and has the following structure: 
 ```
 controls:
-     (active | passive) IDENTIFIER ARITY
+     (active | passive) IDENTIFIER integer
 ``` 
 
-If a controls statement is present you have to specify at least a control.
-Note going forward: 
-IDENTIFIER : The typical variable identifier that can't begin with a number ('x', 'Foo')
-You can't have two controls,names,rules,properties sharing the same identifier, but you can have repeted identifiers in different sets (a control and a rule sharing the same name). Properties can share names with rules without raising errors.
-This latter case generates a warning, but the model is considered fine.
-ARITY : a natural integer.
+If a controls statement is present you have to specify at least a control.  
+The integer stands for control's arity.  
+  
+**Note going forward:**    
+IDENTIFIER : The typical variable identifier that can't begin with a number ('x', 'Foo')  
+You can't have two controls,names,rules,properties sharing the same identifier, but you can have repeted identifiers in different sets (a control and a rule sharing the same name).  
+Properties can share names with rules without raising errors.  
+This latter case generates a warning, but the model is considered fine.  
+  
 
 _Example_
 ```
@@ -45,8 +48,8 @@ controls:
 
 
 ## Names
-Names serve the purpose of defining connection points and may be present in 'links'.
-A 'names' statement has the following structure:
+Names serve the purpose of defining connection points and may be present in 'links'.  
+A 'names' statement has the following structure:  
 
 ```
 names:  
@@ -64,9 +67,9 @@ names:
 
 
 ## Rules
-Reaction rules are the essential engine of bigraphical reaction systems and specify how our model should transform.
-You can have many rules! Variables are preceded by the AT ('@') symbol.
-Rules follow this structure:
+Reaction rules are the essential engine of bigraphical reaction systems and specify how our model should transform.  
+You can have many rules! Variables are preceded by the AT ('@') symbol.  
+Rules follow this structure:  
 
 ```
 rule IDENTIFIER = rule_body
@@ -84,8 +87,8 @@ rule_body respects the 'term language'.
 
 
 ## Model
-The model is the starting configuration of our bigraph.
-**Name model and file name must be the same! **
+The model is the starting configuration of our bigraph.  
+**Name model and file name must be the same!**
 
 ```
 model IDENTIFIER = model_body
