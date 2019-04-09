@@ -164,7 +164,7 @@ $n   : bigraph hole
 nil  : empty node  
     -    : unlinked  
 
-Of course, n may cover controls and names already defined.    
+n usually covers controls and names already defined.    
 
 
 ## Property Language
@@ -185,4 +185,4 @@ E ::= integer literal
 
 ____________________________
 Here usual boolean predicates are used.  
-predicates may be something along the lines of empty(), terminal(), matches(t) as specified in bigmc syntax.
+Predicates are akin to empty(), terminal(), matches(t) as specified in bigmc syntax.
