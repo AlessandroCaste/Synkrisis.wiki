@@ -1,22 +1,20 @@
 ## Overview
 
-Synkrisis syntax aims to be light and accessible.
-Any model checker that wishes to integrate with Synkrisis can exploit the constructs we detail here.
-Syntax represents an updated, stricter version of the one found in [bigmc](https://github.com/bigmc/bigmc).
-Structure is the following:
+Synkrisis syntax aims to be light and accessible, and represents an updated, stricter version of the one found in [bigmc](https://github.com/bigmc/bigmc).  
+Structure is the following:  
 
-<controls>
-<names>
-<rules>
-<model specification>
-<additional properties>
+`controls`  
+`names`  
+`rules`  
+`model specification`  
+`additional properties`  
 
 You can write multiple rules and properties statements.
 With the exception of model specification itself all sections can be omitted.
 Note that spacing does not matter and ';' gets simply discarded by the parser.
 
 Single-Line comments are introduced by '#'  
-Multi-Line comments are encapsuled between /* [TEXT] */  
+Multi-Line comments are encapsuled /* like in c/Java */  
 
 Synkrisis as of now accepts .txt and .bigraph files.  
 **Note:** code in this page refers to the 'airport.bigraph' you can find as a sample in the repo.
