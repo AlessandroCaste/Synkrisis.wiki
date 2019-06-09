@@ -1,10 +1,11 @@
 ### A complying model
 
-Synkrisis verifies your model satisfy certain standard.  
-This way it ensures to correctly output and trasform it, submitting results to external tools.  
-First of all, keep in mind that file and model must _share the same name_.  
-
+Synkrisis verifies your model is well-specified.  
 Currently, the specification layer verifies the following conditions:  
+
+### File and model must share the same name
+
+***
 
 ### Grammar structure has to be respected.  
 
@@ -39,4 +40,4 @@ Note names can appear for the first time inside the model definition.
 
 ### Unused controls and names are reported with a warning message
 
-The model will be accepted but..just check if everything's as expected.
+The model will be accepted but..just check everything's as expected.
