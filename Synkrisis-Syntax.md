@@ -6,12 +6,14 @@ Structure is the following:
 `controls`  
 `names`  
 `rules`  
-`model specification`  
-`additional properties`  
+`model specification` 
+`markers`  
+`spot-properties`  
+`external properties`  
 
-You can write multiple rules and properties statements.
-With the exception of model specification itself all sections can be omitted.
-Note that spacing does not matter and ';' gets simply discarded by the parser.
+You can write multiple rules and markers statements.
+Please note that with the sole exception of model specification itself all sections can be omitted.
+Spacing does not matter and ';' gets simply discarded by the parser.
 
 Single-Line comments are introduced by '#'  
 Multi-Line comments are encapsuled /* like in c/Java */  
@@ -118,19 +120,36 @@ Gates.(
 
 The model_body respects the 'term language'.
 Note that no variables ('@') can be specified in models.  
-## Properties
-Properties specify special condition the model must satisfy at any step during state generation.
-There can be multiple properties and are specified in the following way:
+## Markers
+Makers are tasked to mark (you guessed it) the state of the labeled transition system, producing a doubly labeled transition system. States are extremely valuable since they allow us to verify whether the model has satisfied some particular conditions, usually specific node configurations.
+There can be multiple markers and they are specified in the following way:
  
 ```
-property IDENTIFIER = property_body
+marker IDENTIFIER = marker_body
 ``` 
 _Example_ 
 ```
-property finished = !empty()
+marker finished =  matches(A.B)
 ``` 
+That is, a state is marked as 'finished' when the A.B bigraphical structure can be found inside it.
+The markers follows a 'term language'.  
 
-The property_body respect the 'property language'.
+## Spot-properties
+Spot-properties refer to the Spot LTL, ω-automata manipulation and model checking library.  
+Together with the 'external properties' section, it is separated from the rest of the model by a 'properties:' keyword and allows for the definition of spot acceptance states through the 'acc-name' and 'Acceptance' Spot keywords. 
+Note that the syntax is borrowed directly from Spot's own, but the arguments can be Synkrisis markers!  
+
+
+_Example_
+```
+properties:
+    SPOT-ACCEPTANCE =
+        acc-name: generalized-co-Buchi 3
+        Acceptance: 3 Fin(objective_met) | Fin(!he_forgot_the_pager) | Fin(nursestation_meeting)``` 
+```
+Here we defined a generalized-co-Buchi acceptance made of 3 states.  
+
+## External Properties
 
 ## Term Language
 
