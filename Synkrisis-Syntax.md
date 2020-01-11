@@ -145,7 +145,7 @@ _Example_
 properties:
     SPOT-ACCEPTANCE =
         acc-name: generalized-co-Buchi 3
-        Acceptance: 3 Fin(objective_met) | Fin(!he_forgot_the_pager) | Fin(nursestation_meeting)``` 
+        Acceptance: 3 Fin(objective_met) | Fin(!he_forgot_the_pager) | Fin(nursestation_meeting) 
 ```
 Here we defined a generalized-co-Buchi acceptance made of 3 states.  
 
