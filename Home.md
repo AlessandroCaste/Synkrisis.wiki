@@ -1,26 +1,27 @@
 ### Welcome to the Synkrisis wiki!
 
-Synkrisis is a toolchain designed to be extensible.  
-It supports BRS (bigraphic reactive systems) and integrates different tools to provide complete analysis.  
+Synkrisis is a BRS (bigraphic reactive systems) toolchain designed to be extensible: it supports  and integrates different tools to provide a complete model analysis.  
+A detailed explanation of Synkrisis' scope and inner working can be found here: 
+https://www.politesi.polimi.it/handle/10589/149876.  
+Here you will find quicker resources on how to actually handle the tool itself.
 
-### Specification Layer
+## The toolchain
+Synkrisis behavior can be split into two main phases: 
+1. Static Analysis, that deals with syntax checking and model translation
+2. Dynamic Analysis, that deals with bigraph exporting to external interpreters and streamlining of subsequent results
+
+
+### Static Analysis 
 ***
-The basic duty of Synkrisis is checking that your bigraph model is complying with its syntax.  
-Once standardized, model can be trasformed and seamlessly submitted to external tools.  
+Synkrisis provides a unique, standardized bigraphical representation; it's been inspired by the BigMC model checker own syntax and is a stricter and lighter version of it.
+You may find sample Synkrisis models in the jupyter notebook or, naturally, in this very repo ('src/test/java/models').  
+Synkrisis' model syntax constitutes an indipendent specification layer that easily allows to plug-in new external checkers and pre-emptively type check model definitions. 
 
-[Synkrisis Syntax](https://github.com/AlessandroCaste/Synkrisis/wiki/Synkrisis-Syntax)
-
+[Synkrisis Syntax](https://github.com/AlessandroCaste/Synkrisis/wiki/Synkrisis-Syntax)  
 [Specification Layer: relevant checks](https://github.com/AlessandroCaste/Synkrisis/wiki/Specification-Layer)
 
+### Dynamic Analysis
+***
+WIP
    
-### Basic plug-ins
-***
-
-### Adding further plugins
-***
-
-### Bigraphs
-***
-
-[A quick introduction on bigraphs by IT University of Copenaghen](https://www.itu.dk/research/pls/wiki/index.php/A_Brief_Introduction_To_Bigraphs)
 
