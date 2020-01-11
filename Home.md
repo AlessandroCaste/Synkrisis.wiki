@@ -15,7 +15,7 @@ Synkrisis behavior can be split into two main phases:
 ***
 Synkrisis provides a unique, standardized bigraphical representation; it's been inspired by the BigMC model checker own syntax and is a stricter and lighter version of it.
 You may find sample Synkrisis models in the jupyter notebook or, naturally, in this very repo ('src/test/java/models').  
-Synkrisis' model syntax constitutes an indipendent specification layer that easily allows to plug-in new external checkers and pre-emptively type check model definitions. 
+Synkrisis' model syntax constitutes an indipendent specification layer that easily allows to plug-in external checkers and pre-emptively type check model definitions. 
 
 [Synkrisis Syntax](https://github.com/AlessandroCaste/Synkrisis/wiki/Synkrisis-Syntax)  
 [Specification Layer: relevant checks](https://github.com/AlessandroCaste/Synkrisis/wiki/Specification-Layer)
