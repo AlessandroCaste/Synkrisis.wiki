@@ -9,7 +9,9 @@ Here you will find quicker resources on how to actually handle the tool itself.
 Synkrisis behavior can be split into two main phases: 
 1. Static Analysis, that deals with syntax checking and model translation
 2. Dynamic Analysis, that deals with bigraph exporting to external interpreters and streamlining of subsequent results
-
+  
+A BRS specifies a bigraphical structure and a set of reactions tasked to change it: by progressively reconfiguring nodes and links, a series of states is produced. It may be better understood by thinking of the similar graph rewriting techniques.  
+The final result is a doubly labeled transition system (DLTS) representing the dynamical behaviour of our entities.  
 
 ### Static Analysis 
 ***
