@@ -24,6 +24,19 @@ Synkrisis' model syntax constitutes an indipendent specification layer that easi
 
 ### Dynamic Analysis
 ***
-WIP
-   
+Synkrisis standardized model is then tasked to interface with external tools.  
+There are two kinds of such tools: 
+* BRSI: Bigraphical Reactive System Interpreters, that produce a Doubly-Labeled transition system (DLTS) from our starting specification
+* Model Checkers, the final target of our toolchain, in order to validate bigraphical models through existing software  
+Note that in order to provide a meaningful and powerful integration with external model checkers we expect BRSI to be able to output not only an edge-labeled transition system, but also to mark states according to some propositional properties.  
+Currently, Synkrisis runs on:
 
+BigMC (the Bigraphical Model Checker) as Bigraphical Reaction System Interpreter, outputting transition graphs
+(https://github.com/AlessandroCaste/bigmc)
+
+And it allows exporting to the following model checkers:
+
+SPOT model checker, HOA format (https://spot.lrde.epita.fr/)
+PRISM model checker (https://www.prismmodelchecker.org/)
+
+Details on how these interactions work require some basic level understanding of these tools, and are easily illustrated by the sample cases provided in the documentation and in the thesis.  
