@@ -28,6 +28,7 @@ Synkrisis standardized model is then tasked to interface with external tools.
 There are two kinds of such tools: 
 * BRSI: Bigraphical Reactive System Interpreters, that produce a Doubly-Labeled transition system (DLTS) from our starting specification
 * Model Checkers, the final target of our toolchain, in order to validate bigraphical models through existing software  
+
 Note that in order to provide a meaningful and powerful integration with external model checkers we expect BRSI to be able to output not only an edge-labeled transition system, but also to mark states according to some propositional properties.  
 Currently, Synkrisis runs on:
 
